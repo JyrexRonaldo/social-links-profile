@@ -1,34 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Social links profile</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link href="./css/output.css" rel="stylesheet" />
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
-
-  Jessica Randall
-  London, United Kingdom
-  "Front-end developer and avid reader."
-
-  GitHub
-  Frontend Mentor
-  LinkedIn
-  Twitter
-  Instagram
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div>
-</body>
+    <title>Frontend Mentor | Social links profile</title>
+  </head>
+  <body
+    class="flex h-screen items-center justify-center rounded-[12px] bg-[#141414]"
+  >
+    <main
+      class="flex h-[611px] w-[384px] flex-col items-center gap-[24px] bg-[#1F1F1F] p-[40px] text-white"
+    >
+      <img
+        class="size-[88px] rounded-[999px]"
+        src="./assets/images/avatar-jessica.jpeg"
+        alt="profile-pic"
+      />
+      <div
+        class="name-location flex h-[61px] w-[304px] flex-col items-center gap-[4px]"
+      >
+        <p
+          class="h-[36px] w-[304px] text-center font-[inter] text-[24px]/[150%] font-semibold"
+        >
+          Jessica Randall
+        </p>
+        <p
+          class="h-[21px] w-[304px] text-center font-[inter] text-[14px]/[150%] font-bold text-[#C4F82A]"
+        >
+          London, United Kingdom
+        </p>
+      </div>
+      <p
+        class="h-[21px] w-[304px] text-center font-[inter] text-[14px]/[150%] font-normal"
+      >
+        "Front-end developer and avid reader."
+      </p>
+      <div
+        class="*:ease-[cubic-bezier(0.4, 0, 0.2, 1)] flex h-[289px] w-[304px] flex-col gap-[16px] *:flex *:h-[45px] *:w-[304px] *:cursor-pointer *:items-center *:justify-center *:gap-[8px] *:rounded-[8px] *:bg-[#333333] *:p-[12px] *:font-[Inter] *:text-[14px]/[150%] *:transition *:duration-600 *:hover:bg-[#C4F82A] *:hover:text-[#333333]"
+      >
+        <button>GitHub</button>
+        <button>Frontend Mentor</button>
+        <button>LinkedIn</button>
+        <button>Twitter</button>
+        <button>Instagram</button>
+      </div>
+    </main>
+  </body>
 </html>
